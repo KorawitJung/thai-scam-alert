@@ -50,11 +50,11 @@ def collect(fetch_news, fetch_trends, days=FETCH_DAYS):
 
 
 def merge(store, found, today):
-    seen = {norm(i["title"]) for i in store}
     oldest = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
     newest = (today + dt.timedelta(days=1)).isoformat()
-    out = list(store)
-    for item in found:
+    seen, out = set(), []
+    for item in list(store) + list(found):
+        item = {**item, "title": sources.clean_title(item["title"])}
         key = norm(item["title"])
         if key and key not in seen:
             seen.add(key)
