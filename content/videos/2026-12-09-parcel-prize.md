@@ -1,7 +1,7 @@
 ---
 id: 2026-12-09-parcel-prize
 type: callcenter
-status: draft
+status: approved
 date: 2026-12-09
 sources: https://www.posttoday.com/smart-life/753051 | https://www.thairath.co.th/news/crime/2957196
 ---
