@@ -1,0 +1,45 @@
+name: Approve a draft
+
+# Run from the Actions tab (or the GitHub mobile app): type the draft id, for
+# example 2026-12-09-shopping. It flips "status: draft" to "status: approved" in
+# content/warnings/<id>.md and content/videos/<id>.md, then redeploys the site.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Draft id (the file name without .md)"
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Approve
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          case "$ID" in *[!A-Za-z0-9._-]*|"") echo "Bad id: $ID"; exit 1;; esac
+          found=0
+          for f in "content/warnings/$ID.md" "content/videos/$ID.md"; do
+            if [ -f "$f" ]; then
+              sed -i '0,/^status: draft/s//status: approved/' "$f"
+              grep -q '^status: approved' "$f" || { echo "$f has no 'status: draft' line"; exit 1; }
+              found=1
+            fi
+          done
+          [ "$found" = 1 ] || { echo "No draft named $ID"; exit 1; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          git diff --cached --quiet && { echo "Already approved"; exit 0; }
+          git commit -m "approve: $ID"
+          git push origin HEAD:main
+      - name: Redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --ref main

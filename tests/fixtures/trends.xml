@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up trending searches for tests and offline preview. -->
+<rss xmlns:ht="https://trends.google.com/trending/rss" version="2.0"><channel><title>Daily Search Trends</title>
+<item><title>แก๊งคอลเซ็นเตอร์</title><ht:approx_traffic>2000+</ht:approx_traffic><pubDate>Wed, 9 Dec 2026 05:00:00 +0700</pubDate>
+<ht:news_item><ht:news_item_title>รวบแก๊งคอลเซ็นเตอร์ หลอกเหยื่อทั่วประเทศ</ht:news_item_title><ht:news_item_url>https://example.com/t1</ht:news_item_url></ht:news_item></item>
+<item><title>ปปช</title><ht:approx_traffic>500+</ht:approx_traffic><pubDate>Wed, 9 Dec 2026 05:00:00 +0700</pubDate>
+<ht:news_item><ht:news_item_title>ปปช ฟันโกงสอบท้องถิ่น รับสินบน</ht:news_item_title><ht:news_item_url>https://example.com/t2</ht:news_item_url></ht:news_item></item>
+<item><title>บอลวันนี้</title><ht:approx_traffic>10K+</ht:approx_traffic><pubDate>Wed, 9 Dec 2026 05:00:00 +0700</pubDate>
+<ht:news_item><ht:news_item_title>ผลบอลเมื่อคืน</ht:news_item_title><ht:news_item_url>https://example.com/t3</ht:news_item_url></ht:news_item></item>
+</channel></rss>
