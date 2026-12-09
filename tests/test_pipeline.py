@@ -166,3 +166,11 @@ def test_every_file_in_content_parses():
             meta, _ = content.parse(path.read_text(encoding="utf-8"), path.name)
             assert meta["type"] in BY_ID, path.name
     content.load_warnings(ROOT / "content" / "warnings", approved_only=False)
+
+
+def test_photo_gallery_copies_of_one_story_count_once():
+    a = {"title": "นนท์ เอาคืนมิจฉาชีพ ! รูปที่ 9", "published": "2026-12-08", "type": "other"}
+    b = {"title": "นนท์ เอาคืนมิจฉาชีพ ! รูปที่ 12", "published": "2026-12-08", "type": "other"}
+    c = {"title": "อัลบั้มภาพ กัน เคลื่อนไหว บัญชีม้า (6 ภาพ)", "published": "2026-12-08", "type": "mule"}
+    out = build.merge([a], [b, c], TODAY)
+    assert [i["title"] for i in out] == ["นนท์ เอาคืนมิจฉาชีพ !", "กัน เคลื่อนไหว บัญชีม้า"]

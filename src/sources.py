@@ -4,6 +4,7 @@ Both feeds are free and need no key. Any failure raises SourceError so the build
 stops and publishes nothing (see README, "Live data only").
 """
 import email.utils
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -46,6 +47,14 @@ def _child(node, name):
     return ""
 
 
+# Photo-gallery pages repeat one story as "... รูปที่ 3", "... รูปที่ 7" or "(6 ภาพ)".
+_GALLERY = re.compile(r"\s*(รูปที่\s*\d+|\(\d+\s*ภาพ\))\s*$|^อัลบั้มภาพ\s*")
+
+
+def clean_title(title):
+    return _GALLERY.sub("", title).strip()
+
+
 def _date(text):
     try:
         return email.utils.parsedate_to_datetime(text).date().isoformat()
@@ -69,7 +78,7 @@ def parse_news(xml_bytes):
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3].strip()
         out.append({
-            "title": title,
+            "title": clean_title(title),
             "source": source,
             "link": _child(item, "link"),
             "published": _date(_child(item, "pubDate")),
