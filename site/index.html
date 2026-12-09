@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เรดาร์มิจฉาชีพ · Scam Radar TH</title>
+<meta name="description" content="ติดตามกลโกงออนไลน์ที่กำลังระบาดในไทย อัปเดตทุกวันจากข่าวและการค้นหา พร้อมวิธีรับมือ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sample" class="sample" hidden></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="dot" aria-hidden="true"></span><span data-t="brand"></span></a>
+    <div class="top-right">
+      <span class="updated" id="updated"></span>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="th" aria-pressed="true">ไทย</button><button data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero" aria-live="polite"></section>
+
+  <aside class="hotline">
+    <strong data-t="hotlineTitle"></strong>
+    <span data-t="hotlineBody"></span>
+    <a href="tel:1441" class="call">1441</a>
+  </aside>
+
+  <section class="block">
+    <div class="block-head">
+      <h2 data-t="compareTitle"></h2>
+      <p class="note" data-t="compareNote"></p>
+    </div>
+    <div class="table-head" aria-hidden="true">
+      <span data-t="colType"></span><span data-t="col7"></span><span data-t="colChange"></span><span data-t="col30"></span>
+    </div>
+    <ol class="types" id="types"></ol>
+  </section>
+
+  <section class="block" id="warnings-block">
+    <div class="block-head">
+      <h2 data-t="warningsTitle"></h2>
+      <p class="note" data-t="warningsNote"></p>
+    </div>
+    <div class="cards" id="warnings"></div>
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <h2 data-t="newsTitle"></h2>
+      <p class="note" data-t="newsNote"></p>
+    </div>
+    <div class="chips" id="chips" role="group"></div>
+    <ul class="news" id="news"></ul>
+    <button class="more" id="more" hidden></button>
+  </section>
+
+  <section class="block two">
+    <div>
+      <h2 data-t="trendsTitle"></h2>
+      <p class="note" data-t="trendsNote"></p>
+      <ul class="trends" id="trends"></ul>
+    </div>
+    <div class="fact">
+      <h2 data-t="factTitle"></h2>
+      <p class="big-num">97.7%</p>
+      <p data-t="factBody"></p>
+      <p class="note"><span data-t="factNote"></span> <a href="https://github.com/KorawitJung/fraud-detection-dca" rel="noopener">fraud-detection-dca</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2 data-t="methodTitle"></h2>
+    <p data-t="methodBody"></p>
+    <p data-t="disclaimer"></p>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
