@@ -1,30 +1,58 @@
-# Draft brief 2026-12-09
+# Draft brief 2026-12-10
 
 Written by src/build.py. The drafting routine reads this (see ROUTINE.md).
 
-## mule: บัญชีม้า / ซิมม้า (39 headlines this week, 8 last week)
+## mule: บัญชีม้า / ซิมม้า (35 headlines this week, 27 last week)
 
-- 2026-12-09 “กฤตนัย-คณิชา” โยงบัญชีม้ามูลนิธิ “กันจอมพลัง“ ประสานผ่านทนาย เข้าพบดีเอสไอ บ่ายโมงนี้ (ผู้จัดการออนไลน์) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEX3JQWV9SRTRkeHRwNjRIcms0Z3B1YnZwSzRFTXgyYXY2ZGVwZUEyN0FWZ2FiTVlXWlpETEZzLWoxdHN3ZDYyamlhN1hZTFJ4RmxCY0d1elVxemFy?oc=5
-- 2026-12-09 บช.ก.ลุยสอบบัญชีม้า"พิมพิมล" ยันใช้เวลาไม่นาน ลั่นไม่มีใครกดดันได้! (ผู้จัดการออนไลน์) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VOVpjTWdpY3AwOEVXSHNuNWlnTXdMeWlJSW5WRXFOYWJHN0tQalZaS2YzUGgtdG1FZWpzaTAwOTg3RDl6ME93NlRzYTB3ZGFNYWtlY1lnX2xkNVFI?oc=5
-- 2026-12-08 ‘เอกนิติ’ เปิด 4 มาตรการ Connect the Dots เชื่อมข้อมูลการเงิน สกัดทุนเทา-บัญชีม้าแบบครบวงจร (thestandard.co) https://news.google.com/rss/articles/CBMiaEFVX3lxTE05LVNQXy1QdVdUeW82SWsxWWNnaWNhYzFZMTBPYWJTS212SFgxMG54aGFXdWYyeE9rTWFoajFVRHZ3b18wMC1PZ0ZqdFcyTXI3UVJzamVuX0gxQnZFdjVIZjZId2V0ZVB0?oc=5
-- 2026-12-08 ให้เพื่อนยืมบัญชีผิดไหม ? บัญชีม้าโดนแจ้งความ ทำอย่างไรดี ?: ทันทุกกลโกง กับ “เดียว ธันชนน” (Thai PBS) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KbGtuemVPdEVXbHB1NjZXWlVZdndhXzlkWklHelRldWxMWVN5UjlRUXhILU9oNTRhb2gxUkpxTWFlcTIzQk1jSnBLeTdBMXJYVU9Gekg4clU?oc=5
-- 2026-12-08 เริ่มนับหนึ่งแล้ว!! "หนุ่ม กรรชัย" ลั่นหารือ "ปอศ." เรียกได้เต็มปาก "พิมพิมล" เป็นบัญชีนอมินี ถูกนำใช้รับเงินบริจาค รอสอบเป็นบัญชีม้าหรือไม่ รับคาใจข้อมูลคำให้การพยาน DSI หลุุดรั่ว??? (topnews.co.th) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rd29xZWlqOFZJYUdZcTJqb1BIaDhLcXFDUkp5TVJLQUZvWUpDT2RSVm5MTkJZdzVvWGctYVVBVVotb1hlaHFpbXZUaUlKaU0?oc=5
+- 2026-12-10 เอกภพ สายไหม แฉเส้นเงินปริศนา บัญชีม้าโอนใช้ส่วนตัว ชาวเน็ตแห่เมนต์รอฟังข่าวดี (Thaiger) https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yTEw3TlBxbHlQUUV2blViYW5XallmN0xQLU9lUVI1YV9IVktIZXRWTk9fMHlaRnZnWEtUN2dvTUw0THpDRnBKWXFGbnJxc0RO?oc=5
+- 2026-12-10 สืบภาค 2 ร่วม ตชด. ลุย 3 จุด อรัญประเทศ ทลายแก๊งบัญชีม้าใช้ระบบ Payment Gateway ฟอกเงินสแกมเมอร์-เว็บพนันของกลางอื้อ (สวพ.FM91) https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DLVNvOVRMWDNHN0xFa1d3WEQwSXM2eER4WnpPdUFaaGxmV0hFaEpkNktEaHNfQ1g5dHdGdlRjLUhvSlQ4Q0EtSDlhRTc4QQ?oc=5
+- 2026-12-10 สืบภาค 2 ร่วม ตชด. ลุย 3 จุด อรัญประเทศ ทลายแก๊งบัญชีม้า | สวพ.FM91 (LINE TODAY) https://news.google.com/rss/articles/CBMic0FVX3lxTE5fM0cyQkNfWVBKQmNsOUsyRjZNNVRfeG9DWkJndnlPRml4aGhqOTlJb0VVYlJ6VnBXdjZfS0I2UnpKRnQ2RnNRc2ZBcndjT0JBclZ1WWNlcG9haW5Yd1h3b2FqWloxbktwcFhiVnNieVpPc0k?oc=5
+- 2026-12-10 ปูพรมรวบตอนฟ้าสาง! ตร.ไซเบอร์ ขยายผลทลายแก๊งซื้อขายบัญชีม้า ส่งแก๊งสแกมเมอร์-เว็บพนันในพื้นที่แม่สอด (สวพ.FM91) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QMlZqQ214eHhQNFhORHRrSTZBd3M2ZmZEZmJoQWJQc1Y5TXVaZmZuZWJCVmlQUGpiR3Q5bFluczBGN3RfUXhtTHZpNUR0RFlFX3ZB?oc=5
+- 2026-12-10 ปูพรมรวบตอนฟ้าสาง ขยายผลแก๊งรับซื้อบัญชีม้าแม่สอด (ช่อง 7) https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5UVRFVjJqdDVtOFU3SlREeDU5aEpvT05tTUxFdVZ4cFRSd2lHRUhtNUFka3ZfR0diSVdHN1o4SUhuWTFfU01nUVNtWQ?oc=5
 
-## callcenter: แก๊งคอลเซ็นเตอร์ / อ้างเป็นเจ้าหน้าที่ (29 headlines this week, 0 last week)
+## callcenter: แก๊งคอลเซ็นเตอร์ / อ้างเป็นเจ้าหน้าที่ (30 headlines this week, 4 last week)
 
+- 2026-12-09 📍จริงจัง เด็ดขาด
+
+⛔️ตำรวจเดินหน้าปราบสแกมเมอร์ 
+⛔️สกัดแก๊งคอลเซ็นเตอร์ 
+⛔️ตัดวงจรอาชญากรรมออนไลน์
+
+ความเสียหายลดลงกว่า 68%
+
+สถิติการรับแจ้งความคดีอาชญากรรมทางเทคโนโลยี สะท้อนแนวโน้มความเสียหายที่ลดลงอย่างชัดเจน
+
+🔺มูลค่าความเสียหายเฉลี่ยต่อวัน
+
+* มกราคม – มิถุนายน 2567 : 117 ล้านบาท
+* มกราคม – เมษายน 2569 : 62.33 ล้านบาท
+* กรกฎาคม – พฤศจิกายน 2569 : 37.08 ล้านบาท
+
+ความเสียหายเฉลี่ยลดลงเกือบ 80 ล้านบาทต่อวัน เมื่อเทียบกับช่วงครึ่งปีแรกของปี 2567
+
+🔻3 มาตรการเชิงรุก ตัดวงจรอาชญากรรมออนไลน์
+
+1. ผนึกกำลังทุกภาคส่วน
+ศูนย์ต่อต้านการฉ้อโกงออนไลน์ (ACSC) สำนักงานตำรวจแห่งชาติ ร่วมมือกับภาครัฐ เอกชน และหน่วยงานต่างประเทศ
+
+2. ปราบปรามจริงจัง เด็ดขาด
+กวาดล้างเครือข่ายสแกมเมอร์ แก๊งคอลเซ็นเตอร์ บัญชีม้า ยึดอุปกรณ์สื่อสารผิดกฎหมาย ติดตามอายัดทรัพย์สินเพื่อคืนผู้เสียหาย
+
+3. ป้องกันเชิงรุก สร้างภูมิคุ้มกัน
+สร้าง “ไซเบอร์วัคซีน” เฝ้าระวังกลโกง สื่อสารเตือนภัยให้ประชาชนรู้เท่าทันมิจฉาชีพ
+.
+สำนักงานตำรวจแห่งชาติมุ่งมั่นป้องกันและปราบปรามอาชญากรรมออนไลน์อย่างต่อเนื่อง เพื่อปกป้องประชาชนจากทุกกลโกง
+
+#ปราบสแ (Facebook) https://news.google.com/rss/articles/CBMiiAhBVV95cUxOSUZuNEdkNjItQmpfMFVvWnB4amN6a3VCOWRWU0hzc3NCN1AxQXZXZlNEWF9NSUYxT1R1MFVyMDRkQUlfbXh1RlBCbkthVzUyZ2g3VkFrZFlYYl9ZOUVHLXozTHBYNWwzbjF3MElKOF9ianFDZ0tmVENEdHNGSEE0bXQyVmpMSzVORFIwWlB1aWJHbWZiLXlaR3J5VzdpZnJVTTNWUC1SQXpVamRiR1VEa3l4dFpwdUZwU2ZBQ05tNjdLSHQ2MS1GNHRYbkdoMXpnTWplN200VVJJSG5YZ3ZnYXhtaWx3YTFoczgzQkZLRk5sYXZCS3BNS2Y4RFh4VHoxdVQxR3B0ZWQzUk5IdWt5ZDA4ZEJCekZrNVIzb3RadUVZTzVISGMtZDFla1E2SW43OExzTnhnLW5hcTVvM2ZpSWNTYWg2WGRFT0RlQ01VemxueTZVbGczbmVkLVRveVdrc05zTnM5U25ESzA5VWpKd0YzMkdrV2NRR1pVbUo3bGpkdXdpUDZHbWZ1clRoY1JFR3RUc3FiQjdvQ0ZidlhBczQwZzh4RkxCN0lUMnhYQnI0MFFyQjBYa1pyeWlqR3JGSTRfcGxQeTBCbHRZRkpYZHZVLUFCcDU2Zkh1dEdYZmNwWkJ5Y3BKQWxXYVUyblBWcWlMQkk3UXBoRWNtNUs4M0QzdVpNZ3ZUNzdWOWJNdVc1U2NybXpFY2ZNZXV0VDRacjVXTjFCenBIOHVmaDRfZWlLWnlDNUZGd1plWGkwSm5rZGdvbGFxVzVvVlo5eEJkVUcwMEZlNElvR04yZnllV0FxRVVVN2xrZEthS011R25iRTNZV1hvZERTbGFBaWtORUdVTVhjTm5qSWIybzJBRDA2VXRycFFwLVRNZXVHakFIMzBvRGJsM2JRTm5ZYzRiZXBidnVWbElwVk1sejdIc05JN2haM3dtUC1JYUo3NG1nam9KMElOVWl3cWxQdWxuY2NjYVBqQnJFMjBsWGhDUUpsaUlrc1g1Z2lDQWw4cldOczEyU25JTW9tVzRoODFZaGtneW5qY25oNVRjNkNyX2YxQkswQU94MzByZ3Q0UW9nREcyaXpvRnZIZXJGMGg5OHBUUEE4Z2Uzd2tzOUR0S2pKZWJ5d0RYRXBNUldVMFZ0ZTFyY0pqS19pOWh6MnlPMDAxY2g0NlRCbzFBX3ZiMGl4eE1PWXFnOEhuTFZ6a3BCVHMwb1NQYlhhb09vaXVXb2Y2eG8tendsenFZcTRwOXZnOFJZSUlpNlRjMDQ0Zk53aWxoUTFiRXJ0MjhDWmhMWTNaY2tIQkdtcjVQdGFoand3LVBRcl8yUThMRHVPR2Jwc3FPZDl3SWRZU3V6STlFYVlJYmlvWDM?oc=5
+- 2026-12-09 ลาวกวาดล้างแก๊งคอลเซ็นเตอร์สามเหลี่ยมทองคำ จับกุม 2,106 ราย (Head Topics) https://news.google.com/rss/articles/CBMibkFVX3lxTE9JLXFwbjZleEwwY0NCci1vRnFJQVBlZXM3R2hPaUNqOXZwc0tHRDZfMEhtUnY4NENFR2ZodUhrUmp0TkhHdWloR3NYeHFJMURDZ25nNnpucER4THNWWUxRaHdrMUpSSnBmV2o2VzJR?oc=5
+- 2026-12-09 ทบ.ระบุแก๊งคอลเซ็นเตอร์ฝั่งพม่า ย้ายฐานมาตั้งตรงข้ามจุดตรวจการณ์เขาน้อย อ.แม่ระมาด จ.ตาก (ประชาไท Prachatai.com) https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSaHM2S0F2bVluenJqb2dHVTA1Zjc3R1RqNy1jQ2h0QVNLRDVVMWY5UXlTSGlCNk9QbTdaR1Q2M0dNM19YdU5QRmZBOEtJU1g3SzNzLWlINA?oc=5
 - 2026-12-08 โผล่อีกราย! สาวเชียงใหม่ถูกแก๊งคอลเซ็นเตอร์หลอก อ้างเป็น ตร.ขู่ตรวจสอบบัญชี สั่งกักตัวในโรงแรม หวังรีดเงินจากพ่อแม่ (chiangmainews.co.th) https://news.google.com/rss/articles/CBMiW0FVX3lxTE54VncwWGtCdDNwNURIemcyQzR4WEtrV0hFMUVHaXROVkZKd1Q1TWpMVGwtMS01ck5xdXlhNE4tZmhsS2E3YjloeGZHcGZISkRNeXVhTGxaTC1TWW8?oc=5
-- 2026-12-08 ตำรวจภูธรภาค 5 บุกช่วยหญิงสาวถูกแก๊งคอลเซ็นเตอร์อ้างเป็น ตร. ข่มขู่โอนเงิน (www.ch7.com) https://news.google.com/rss/articles/CBMiS0FVX3lxTE91dlh3eGdZTEdsLTlEWTdIbWllM1k1N1dvcXJ5ZVdKcnBlUDZDaTlrbUpWZWxucU9kX2UxSVl3Tkd5VUJLY1d4VUtuRQ?oc=5
-- 2026-12-08 ตร.ภูพิงคราชนิเวศน์ ช่วยนศ.สาว โดนแก๊งคอลเซ็นเตอร์ข่มขู่หลอกโอนเงิน รอดหวุดหวิด (banmuang.co.th) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QenlqZDJHZndJVzU2eElMUGlPRXhNYWN4QzF1aVpWZEtWM0h2a1VfMkFUMmg1TkJqNVdRUXB0UkhRQXhCb3kxeTVHS3ZMejRzcFdYdEpzaw?oc=5
-- 2026-12-08 PEA เตือนภัย! ระวังมิจฉาชีพแอบอ้างเป็นเจ้าหน้าที่การไฟฟ้า (จส. 100) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rSWFXYmZWMVQ5RXBaem5qMG1XcTFZVnYxczlBT0tWZlk2d1N1em1HbWFNaU1xOEVIZ3EwSU1RMkJiUVRlTWdJb2V2TEFvVF92ZW5LckJ1V1Z5bWgzUnlIUDlR?oc=5
-- 2026-12-08 1 ปีหลังกวาดล้าง KK Park ชาวฟิลิปปินส์ยังคงถูกหลอกไปทำงานแก๊งคอลเซ็นเตอร์ที่เมียวดี (ประชาไท Prachatai.com) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZcmhSVTBOcWFNeTdyZXljZVllUU9TbXZZR3F0V1B0RE43WngzZ0lTVlFRdWpoY0pyUFVERy1iYjA3T1BqRFMweUdfWll4akw1Y0lUd0xhNA?oc=5
+- 2026-12-08 รวบแก๊งจีน-ไทย ตุ๋นเหยื่อ 15 ล้าน! อ้างเป็นตำรวจ ข่มขู่ให้โอนเงิน (COP'S Magazine) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRjJ0dFRzTnJ2NlJhZDZuaWM0VzlnS0dwaVVWbnpQV18tU0FpUndZWFBjRDlheVJOUFVqMXdNdWdSY2Y5eG4wbDMycms4QlZVRk5MdFZn?oc=5
 
-## investment: หลอกลงทุน / แชร์ลูกโซ่ (16 headlines this week, 1 last week)
+## shopping: หลอกขายของออนไลน์ (18 headlines this week, 1 last week)
 
-- 2026-12-08 โพสต์ทั้งหมด | EP.132โบนัสยังไม่ออก มิจฉาชีพจ้องแล้ว! ระวังหลอกลงทุน อ้างผลตอบแทนสูงรับสิ้นปี (LINE TODAY) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NWTNOVlo0bVZYZHJpMUdCRjhPX3kzTllJWC1tQV94MHJiNnAzSE14ZFhzYm54dUk3YXRnTWFKazF1QjZraFhwMHphTGZLQm5mTTg2d1dlTjFJUmJRQW1PNXJPNHc?oc=5
-- 2026-12-08 ก.ล.ต. ลุยสกัดฟอกเงินตลาดทุน-คริปโท! 
-ปิดบัญชีม้าพุ่ง 68,626 บัญชี
-
-#กลต #ตลาดทุน #ตลาดหุ้น #บัญชีม้า #การฟอกเงิน #คริปโต #สินทรัพย์ดิจิทัล #คริปโทเคอร์เรนซี (Facebook) https://news.google.com/rss/articles/CBMipwdBVV95cUxQYzlLaVdwS0t2Q3VzVGhWOVgyd012X1ZBbk1Lc1dSTS1ZT1V3RzZrWXdWN0ZpLXR0Zld2d19kdjBfVDlYVDdiRTRFdGtOa1Nyc1lMeV81TWwwN2x1SjFSamhvNHFOTjdieUV6cGdmRGVEdHkwSGpqV1F1MTZKZU5mSzFLUmtvOUhHYVRQX2J2dmJ1Vm9ONXVlWE53Z2QtVWxaVWRmbnQ2TG40WWtIMFdUVTRiRndsTVlWOWpMOGIwcXdMSkRVTk9icTBxNlFlSE9teDh4X3lVcFg0UTZzLXBJQTcxNng1STNuNkJwS2xraUk2eUhqOEhHU3JIQ1VETFZBSTlMWjhlc0VabzBvSnQxTFJyNVFWUkdwdXh4TERFYmh1TGFTSTVFNzR0QjJNVTJhdzZIS0JfU2kwempHd3pLeFVGZFBNOWQ1NEVRVnVtVGxFOU9UbjdELXpPbTFscldzLUJxRk1GaG85TWZLQmU2bFBEcXM3NEV0blp6MzkzT25ZdTYxcWJRaUVMSXNQeW5sQS1wcnBNSTdabUhhQml3MFMyU25IbWtReDRSS0VIRWREY1ZhcWtNSmdTUjI3VVRCOUQ3NFBTOE9YbHp1b05BSWdvMHpZVEl4ZjlrSXd1UC1reU5rRlB0MDV0bWxsTC16VTYyUHBiR1J4SmNFQ0prd3BoU29uSWppbDd2WUdNRHFWMHZHLVBIWHhKTUNDS0duSGVScTktOUVud3BpbDgwa2NNQW5tVzlYcW0wTjhQZURqZU1XbGgtYm9tQmlHR29aQmJ6V012ZVd4d2JJcGV4c2xjSmNMZFVaRlZOZkxuZWpUM0xDa3BNS083YkdRSlJCMXRsTEkzOUw4VmlDRkVJdkFlQTZ4bkU2NWlDRXdoRXFiUWlMTVViVmZ5M2ExWjdOWnUzYS02SUZScFlCTDNnbmFBcHl2UHlJblVyRVFGNWNaSjZiNmxsRlRnXzdLajdoclRpV2J0azh0emdsekhGeUVnS0xnMmtrLUxla2hJN1BHWUhWT1cyRGZFTWN5UGE5NkdHTlJQUTJqbFNBZnU3UVoweW1vdDVWQjVVTEZQWnNJV1A3aEhwLS0zcW9Fc09PNnpscDFBclMxWGJIemt0WlR4ZzAyMkNYa2pPUWJOSXZCdXBKcWtlT1lZTzVNQTNfQ2tDQlhiaXhNekdDVkNySENpMGtFY0hVZ1N4VmxvYnFoQWRZUExUdVM4M0I4ZDdSV1FsNzdVdw?oc=5
-- 2026-12-08 ก.ล.ต. ปี 69 คุมเข้ม Travel Rule-Stablecoin สกัดฟอกเงิน กดยอดหลอกลงทุนลดฮวบ 43% (bangkokbiznews) https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZ2FPYVowLVRrOFdxemM4SE53bnh5czRyUEliM040UXJjLTMwRlE5RXMwQWN0ZDl5YjN6RGN3R3JRUGxZTGFjZTVWUzNpakhVM1BxMkRaLXM0cndyNFg0NlBIWXN0Vldk?oc=5
-- 2026-12-08 EP.132โบนัสยังไม่ออก มิจฉาชีพจ้องแล้ว! ระวังหลอกลงทุน อ้างผลตอบแทนสูงรับสิ้นปี | THE ROOM 44 CHANNEL (LINE TODAY) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaENfS212T09CVUFNZ2ZTbTVSMHNtYXlYX3Q0cWpsZHJzUWhhRmVpdGZoc0hwVzlpWXpFNEtoLS1lRUxfU2d6ejZIc2xxU2FXWW5vNElR?oc=5
-- 2026-12-06 แบงค์ พชร แจงด่วน ! หลังมีสาวทักเจอใน Tinder - ส่อหลอกลงทุน ? (kapook.com) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ybDg3cUFFajY1RFVfVlRxLTlKWmYzLUItRVQxSlMzUUdnUnpOY0x5ZGFJN3Q3UUhzeGhJWlg5VWtNQVo0OWZsMGI4U19vRm8yQlcxdEZWR052NDQ?oc=5
+- 2026-12-10 สืบภาค 1 รวบแก๊งหลอกคุณยาย หลอกขายสลากกินแบ่งฯ รางวัลที่ 1 สูญเงินกว่าครึ่งล้าน พบประวัติโชกโชน (LINE TODAY) https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tQm5VZEhzb1NWWnN4SC1oSFF1aWpHeXRXWjF3YUk0Y25uaW5RWnd1NTUtSlUzYnRONVdjYzBKVnNWYXdwakdTa2xJMHZuZk5rSC1EQ25R?oc=5
+- 2026-12-09 แก๊งอดีต ขรก.อาละวาด! หลอกขายสลากรางวัลที่ 1 ยายสูญ 5 แสน (อมรินทร์ทีวี ช่อง 34) https://news.google.com/rss/articles/CBMilgJBVV95cUxQQ3AzOFFxY093eTBMbTdZQVlxTC1HUnNXSDlPS2FLNWppQW5JM2ttRzl3NWpDZE1jUW5DSUlOU0J6QnlyWnljdWxNZEFuOER1bm42VE5JVW9ua1F5SVExbUdGbkpBQVdiMzNST1BxbXVQdmJxdGc5cmlUMmxTYlZFa2ViRHJuRnVEek92TVhWbUFKVGhRWk9vX1A3bGFYU1lxd0tvQkpDLVhnWWVOVUpXaERsWTQwU2F0dkZncDMwVjdEU2VMY25uZXc0cWlabHB5Y20xLWNvODJEb2NBS1ZmYzlxbVlfWXRwZE4zSnMwSTVwN2I1MmpRU21tZDNpbmFvZE00R0plSEdVbUxsSXlyTTN1dlduZw?oc=5
+- 2026-12-09 รวบยกแก๊ง! ต้มตุ๋นหลอกขายหวยรางวัลที่ 1 คุณยายวัย 78 สูญเงินเกือบ 5 แสน | ข่าวช่อง8 (LINE TODAY) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QRTZJcHdmX2o3eGlLMTZWckk4eG1PamIxMWpfNEFsaGlmd2NIWl9SalA2blRUZ2JqNUl0M0U1Z3pXYUp5bkxJa0NsV0RTbkhUNXdXcTJ3?oc=5
+- 2026-12-09 รวบยกแก๊ง! ต้มตุ๋นหลอกขายหวยรางวัลที่ 1 คุณยายวัย 78 สูญเงินเกือบ 5 แสน (ThaiCH8) https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwWWhnSnM5Sm5TWG9jSTJ1Qm1CeXhUWFhwMUs0VlJKLUNGZHlUZ0lDc2lfeEhOM2NKQ0dSSXJVcXRuTVVaNXdaY1NzQU5nQkFJcGlISg?oc=5
+- 2026-12-09 ยายวัย 78 ปี หลงเชื่อแก๊งมิจฉาชีพ หลอกขายลอตเตอรี่รางวัลที่ 1 โดนไปเกือบครึ่งล้าน (thairath.co.th) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sdm54RGVWTWxVZHJGZ0Y0MlkxSWE3T2c2Qmg3aDZiN29pV2Fhc2JGbHVzSnpESmtqQzBtZjg0UFZ2eHpVNUVmSVhmOU5kTXRvbjN6WVktWHI?oc=5
