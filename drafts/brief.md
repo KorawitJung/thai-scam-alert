@@ -1,24 +1,16 @@
-# Draft brief 2026-12-15
+# Draft brief 2026-12-16
 
 Written by src/build.py. The drafting routine reads this (see ROUTINE.md).
 
-## mule: บัญชีม้า / ซิมม้า (61 headlines this week, 46 last week)
+## mule: บัญชีม้า / ซิมม้า (57 headlines this week, 43 last week)
 
+- 2026-12-16 รถเร่รับซื้อบัญชีม้า ตระเวนเข้าหมู่บ้าน ขายบัญชี 1,500 บาท แลกคุก 3 ปี: ทันทุกกลโกง กับ “เดียว ธันชนน” (Thai PBS) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCU1dwVk5FV1dPQkFBUUgtRE9qb3JPbEwyTDVKMlA2bWt6ZWF1LW5tMDA0RUpRVUR3R25faHROOEVzMmpVS2VBMjBiUHpKYnFWckpFNmtBNFc?oc=5
 - 2026-12-15 หมอปลาลั่นไม่มีบัญชีม้า มีแต่บัญชีเมีย! ยันไม่อุ้มกันจอมพลัง (อมรินทร์ทีวี ช่อง 34) https://news.google.com/rss/articles/CBMilgJBVV95cUxPZ211N1ZrRGNhRXhBUGpNVm9rcnY1RkJDemF0cjgzWGxJR1IwWE1DZ3Qzc1Z1LURzTHlLZGttTGJZbHJMMEtvN1hFdzYzTVhCQzlaYUl5SXdhSmxfaUxIWVczM2RLd3ZUVzl3SThMdWtSV1pJWEh1b2Fzd0MxQjE1Z0JvellvRHJLMEdKN3FVa25ac0xKbzkwUlJzUUJ1RlRjMjZfblhNWmd6M29RSjltWmxMM0tHZ0Mtd1dzWDZGRDJDRmd1b1BhVEhLNlUwX000SHp5bFRlYW9xSm9QTS1EanZrRElaRUhYMHBnMWhUd0dSbkdfenlzRWhISkV4N3JzQWdReFo1WW5BVDRHd28wclE0NTd0QQ?oc=5
 - 2026-12-15 ผบ.ตร. เปิด “METACOPS” ระบบรับแจ้งความอัจฉริยะ AI เร่งอายัดบัญชีม้า ติดตามคดีไว นำร่องนครบาล (ไทยแทบลอยด์) https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXV0E5TWN2eHlFLWpWVWxaamluRmppeWVGYkR1MG5YWG9JN0MyNFprUmhvWFJReGdwZWxGNmV6S0dOOUFDR2FfRE92MHZRd1BQ?oc=5
 - 2026-12-15 ตำรวจสอบสวนกลาง บุกรวบกรรมการบริษัทบัญชีม้า เสียหายยับ 200 ล้านบาท | The Bangkok Insight (LINE TODAY) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ic3l5aDFGTXo2RkJCNi0yUWVObklOOU1XTzVRMmtiRFF6b0JtTjZPMEtVdkNPVFlRcUVYVXh4dDFHZW1EQ2w3aWRWX3NZQ3NwU2M4N3dn?oc=5
 - 2026-12-15 ตม.เชียงแสน รับตัว 27 คนไทยกลับจากลาว พบ 1 รายมีหมายจับฉ้อโกง-บัญชีม้า (แนวหน้า) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IeGpuYjhKUmtvMkFNQ3lYZEN1U2tDS1VOaDczUlhzcGZOMFg4TDd0NGFPSHVVbGpYQnExYnU5c3pCTWY1R3dHUjJaRjlnUXFiQVJQQXJSSDUxdw?oc=5
-- 2026-12-15 DSI เผยสอบ “กัน จอมพลัง” เกือบ 5 ชั่วโมง พบตอบกว้าง-เลี่ยงบางประเด็น จ่อเช็กเส้นทางเงินบริจาค-บัญชีม้า ไม่ตัดเรียกสอบรอบ 3 ย้ำยังไม่ยืนยันข่าวออกหมายจับ | THE ROOM 44 CHANNEL (LINE TODAY) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QTC1iRWtQc3RpYkNUa3FPUGxLTGhtYUJYcDQwMkJ1U3VJekItODJiUmItS01RdG5rc1F3dHRrcE5aelJidGN3MC0zbDZRTkxvbHlMeFNR?oc=5
 
-## shopping: หลอกขายของออนไลน์ (19 headlines this week, 11 last week)
-
-- 2026-12-14 รวบยกแก๊งหลอกขายลอตเตอรี่ รางวัลที่ 1 จ.นนทบุรี (www.ch7.com) https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pSFZyRmVoVllmQUtrTWlLTTBvWGg4VDlCVHlrVlpZdFlDQmFLWjJGMGwtWFhGWXJwSlM1WFF5UTZ0am1RTjhR?oc=5
-- 2026-12-13 โดนรวบยกแก๊ง! หลอกขายล็อตเตอรี่รางวัลที่ 1 ปลอม-ตุ๋นคุณยายวัย 78 สูญเงินเกือบครึ่งล้าน (แนวหน้า) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xVFFCdmVyek02SHlFd3hJTmtlTFZXa25UVFV4SFJJOEJ0U2xNOGhuWnhIZ1hEYVlUMzM0aV9TUUlGZWdIMzRTU3JXU1BmVUU?oc=5
-- 2026-12-13 เตือนภัยสาย EDM! ระวังมิจฉาชีพหลอกขายบัตร Tomorrowland Thailand 2026 พัทยา (www.chiangmainews.co.th) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HeW9BdjVCMk40VVA4aUZpVV9ramthVnRzQkZCU085Q1hqUTQ2Y3kzbWtGb1Fyc3NOR2FXd0haTlFWdHNHU3BpMmdiT0dia0VZbHJjZE4zSkQ?oc=5
-- 2026-12-13 ชาวต่างชาติ เจอหลอกขายสมุนไพร ช่วยลดน้ำหนัก (ช่อง 7) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sWUQtV1pJN2cyYktpb3Z3d09IMXpVYWNidTlMOG9LOUxBNEU2UTQwT2FKa2dOSXFKQ05wWGRLNXJFalBaSnFSSm91UQ?oc=5
-- 2026-12-11 อ่วม! นักท่องเที่ยวอินเดียกว่า 20 ราย แจ้งความที่พัทยา หลังถูกหลอกขายบัตร Tomorrowland สูญเงินกว่า 50,000 บาทต่อคน (Head Topics) https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZWFWckFJemxSd1lmM3pkNENqc21zLVE4Y1RBNWpDWjlNdWttVmFDOFp3TTNfYk1HLXc0ZnNDTjdROUlhcHFCVkRfRzlRaXJYVkpFYzR5SVZ4NDdzSXU5WVlmdE9FX0cxcVBqRmh3?oc=5
-
-## callcenter: แก๊งคอลเซ็นเตอร์ / อ้างเป็นเจ้าหน้าที่ (15 headlines this week, 31 last week)
+## callcenter: แก๊งคอลเซ็นเตอร์ / อ้างเป็นเจ้าหน้าที่ (12 headlines this week, 34 last week)
 
 - 2026-12-15 🚨แอบอ้างเป็นเจ้าหน้าที่ “ขู่ให้กลัว”‼️
 บอกว่ามีคดี เกี่ยวข้องการทำผิดกฎหมาย
@@ -47,3 +39,11 @@ Written by src/build.py. The drafting routine reads this (see ROUTINE.md).
 - 2026-12-12 เตือนภัยนรกคอลเซ็นเตอร์! วันเดียวตุ๋นนักศึกษาอ่วม 3 รายซ้อน สูญเงินร่วม 3 ล้าน มุกเดิม “เอี่ยวซิมม้า-ทุนเรียนต่อต่างประเทศ” ขู่บังคับโอนเกลี้ยงบัญชี (COP'S Magazine) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NdU5TZVVjN1ZHTG5oelA4SVJHVUJsemNCTnhUbi1sRmFBblZvYk9DalA0c0hPamFHNUpLQktZU18xbVJsU3VUTkpjSlZSaGhNZlF0YXd3?oc=5
 - 2026-12-12 เครือข่ายแก๊งคอลเซ็นเตอร์และสแกมเมอร์ปรับฐานทัพหลังถูกกดดันจากจีน ระบาดต่อเนื่องที่ชายแดนไทย (Head Topics) https://news.google.com/rss/articles/CBMibkFVX3lxTE56eXVZYU1Ua3ExQlozNDBlZGd2QjU1YVpReGVKNFpmZjFfUEt4b2VaMl9vMjNrb3BiakRTaHZUUV8wVk5XTTU0ZEM5c0t4Xy00SVZRQXN1Q1BVZXpsX2JHaVc0RGtTRWVzMFJ6dnNn?oc=5
 - 2026-12-11 รวบ 2 ผู้ต้องหา แก๊งคอลเซ็นเตอร์ หลอกนักศึกษาสาววัย 19 ปี ทรัพย์สินที่ยึดมาได้ ตำรวจคืนให้ผู้สียหาย (ช่อง 7) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tdXVDNnN4ODRGU2I0SzZCNF9aOE81TUlGaUZiN2l6bDNPaDJBbHN4eWZYa3FCbTR1WG9EX211Nlh6dEZVelhOam8wdw?oc=5
+
+## shopping: หลอกขายของออนไลน์ (12 headlines this week, 18 last week)
+
+- 2026-12-14 รวบยกแก๊งหลอกขายลอตเตอรี่ รางวัลที่ 1 จ.นนทบุรี (www.ch7.com) https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pSFZyRmVoVllmQUtrTWlLTTBvWGg4VDlCVHlrVlpZdFlDQmFLWjJGMGwtWFhGWXJwSlM1WFF5UTZ0am1RTjhR?oc=5
+- 2026-12-13 โดนรวบยกแก๊ง! หลอกขายล็อตเตอรี่รางวัลที่ 1 ปลอม-ตุ๋นคุณยายวัย 78 สูญเงินเกือบครึ่งล้าน (แนวหน้า) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xVFFCdmVyek02SHlFd3hJTmtlTFZXa25UVFV4SFJJOEJ0U2xNOGhuWnhIZ1hEYVlUMzM0aV9TUUlGZWdIMzRTU3JXU1BmVUU?oc=5
+- 2026-12-13 เตือนภัยสาย EDM! ระวังมิจฉาชีพหลอกขายบัตร Tomorrowland Thailand 2026 พัทยา (www.chiangmainews.co.th) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HeW9BdjVCMk40VVA4aUZpVV9ramthVnRzQkZCU085Q1hqUTQ2Y3kzbWtGb1Fyc3NOR2FXd0haTlFWdHNHU3BpMmdiT0dia0VZbHJjZE4zSkQ?oc=5
+- 2026-12-13 ชาวต่างชาติ เจอหลอกขายสมุนไพร ช่วยลดน้ำหนัก (ช่อง 7) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sWUQtV1pJN2cyYktpb3Z3d09IMXpVYWNidTlMOG9LOUxBNEU2UTQwT2FKa2dOSXFKQ05wWGRLNXJFalBaSnFSSm91UQ?oc=5
+- 2026-12-11 อ่วม! นักท่องเที่ยวอินเดียกว่า 20 ราย แจ้งความที่พัทยา หลังถูกหลอกขายบัตร Tomorrowland สูญเงินกว่า 50,000 บาทต่อคน (Head Topics) https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZWFWckFJemxSd1lmM3pkNENqc21zLVE4Y1RBNWpDWjlNdWttVmFDOFp3TTNfYk1HLXc0ZnNDTjdROUlhcHFCVkRfRzlRaXJYVkpFYzR5SVZ4NDdzSXU5WVlmdE9FX0cxcVBqRmh3?oc=5
