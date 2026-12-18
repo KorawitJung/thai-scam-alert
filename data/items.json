@@ -1,5 +1,19 @@
 [
  {
+  "title": "โปรดระวังการหลอกลวงที่เกี่ยวข้องกับการโอนเงินผ่านญาติ",
+  "source": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrT0s5Nk90UXpPNHpIOC12OVZaWlpzUEtJd3ZSY2ZRaWtaTTBFbEpfZDJwNm0tYWd4c0lQLUthaEo4MXlHa1NJdEVkLTdmQjEybzBfZldxbmdVN1ZHeDZVYlVWMVA1UTQ5QUdOZEF5QVhtZW1obkM4YU03b19TT3M?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "เอไอเอส เตือนด่วน อย่าหลงเชื่อมิจฉาชีพส่ง SMS หลอก",
+  "source": "News.in.th",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVWRmR0tsY3JkX2NyQU44ZU1jR1dka1RIaTVQMzdEZkNkQXVad0kwNlRmdk1JOTkxaVlScGdhZzVrZHp0YlhHT2dSLXVfSGpX?oc=5",
+  "published": "2026-12-17",
+  "type": "phishing"
+ },
+ {
   "title": "เล่นผิดคนแล้วพี่! แก๊งคอลฯ มุกใหม่ปลอมเป็นนิติกรศาล โทรหลอกตำรวจ | 17 ธ.ค. 69 | ข่าวเช้าหัวเขียว",
   "source": "Thairath.co.th",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kSGdnU19uR2hxSTQwb21MbkJtSU5zZ2ZQRkgzbTRRRm44MVNDWmhlUFdsMnBZdEZsWlN6NXVCbjdiUmRyVV9xVkt5NWFWRmdERjZQb2JEYnEtenIwUGRfQ2ZGc3E?oc=5",
@@ -7,9 +21,93 @@
   "type": "other"
  },
  {
+  "title": "เผยเส้นเงิน \"พิมพิมล\" โอนให้ \"หมอปลา-คณิชา\" ส่วนตรวจบัญชีม้า ต้องรอ \"กรรชัย\" ร้องทุกข์",
+  "source": "ThaiCH8",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UTjl0aktjMXd6YmNPZm5ZTEY3OUxaZ001dHZMT3g1T3EycFYtRzVDZ0N0VW83SjZKeXdNcTZQRUk3dThZMmozeHpQUTg2VWhPUjQ0bQ?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "เตือนไม่ฟัง! ป้าหลงรักมิจฉาชีพ อ้างเป็นหมอเมกัน จ่อโอน 1.5 แสน ตร.ห้ามไว้ทัน",
+  "source": "Thaiger",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrbF9OSFlFd0Y2YzcteHJ1UkRuUXpPY2thYVFVaEtDVXcyQkNqbTZmbTk1N3ZibjJnM1JCYTcxcDFSa0t2ckEyclFPQ2VmQW1y?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "เตือนภัย! ระวัง SMS ปลอม อ้างแจกของขวัญปีใหม่ หลอกกดลิงก์ดูดข้อมูลก่อนหลอกโอนเงิน | The Bangkok Insight",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91VmlkMjlTUU9zMEFmLTdvbkg5Wm1yY3dOSVYzbGg2VEw3OXdNcDYzUF9VLVRoZ0NRd3lSWFVGcmZ2ZlJTWEZZUjR2UC1fdGx1dy1iaHhB?oc=5",
+  "published": "2026-12-17",
+  "type": "phishing"
+ },
+ {
+  "title": "หลอกลงทุนโอนเงินล้าน แอบอ้างธนาคารดัง บุกจับลิเกขี้ยา",
+  "source": "bangkokbiznews",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WRk5TWkpzS3lxMDJ2cC1DbEZaa2FjTDJHUUR6VjJGZXNfdmZFbTZTaXBZcjlfUVZSblpXU2VkX25aUHYwUFFOQ0JQc0VYNS1qRENldWI0VEtudzJEdW4yTURVb0JMUQ?oc=5",
+  "published": "2026-12-17",
+  "type": "investment"
+ },
+ {
+  "title": "สตม.เปิดปฏิบัติการขุดบ่อล่อปลา ทลายแก๊งคอลเซ็นเตอร์ รวบผู้ร้ายจีนข้ามชาติทีเดียว 6 คน",
+  "source": "ทอล์คนิวส์ ออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1V1B0WVowSzVjdlpmX1p5OEp3YzBENDZSUnk0d3RJR0FVTTZhUk1qUFBybGVEOHdpeUoxT1RWTllCSXh0cllYNjdDZFFCQWlEeWhGcQ?oc=5",
+  "published": "2026-12-17",
+  "type": "callcenter"
+ },
+ {
   "title": "ล่านายหน้าเถื่อน หลอกคนไทยไปรบรัสเซีย ดับสลด-ขาดการติดต่อ",
   "source": "komchadluek",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLQS1abWM4Nkk2Unk2czgtQjg1WEgxV0dPOTZUNGNuSmRLdFZ5eTRFWXdHZ05FSWJLSnVMV3hxX2RDQ1g0dlZDOVktQzZ5d21UVXJDS1Z3c18?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "ลูกหลานเตือนไม่ฟัง \"ป้า\" สุดท้าย ป้าสูญเงินครึ่งล้าน ให้มิจฉาชีพ",
+  "source": "thainewsonline",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16dEhLZHZTRWVIQXFCTXdXc2htVlJJSjNueXFmX0VXa3dSSjQ5VDdxb0FETlZyeGZ1M3JlR0MtS1dtaGg1a3VBVGNEcDR0ZU5BckdN?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "ระวัง SMS ปลอม อ้างแจกของขวัญปีใหม่ หลอกกดลิงก์ดูดข้อมูลก่อนหลอกโอนเงิน | สวพ.FM91",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQb19MajZ0WmtiSzNNNW5IejgwR01FdTdOdG1ERFQ2SWl0RU5KLUlIT0pGVXFVUUZQUW5BcWl6d1Z5dW1QelZrUUlOVEIybWJGOGlIWXF3?oc=5",
+  "published": "2026-12-17",
+  "type": "phishing"
+ },
+ {
+  "title": "ระวัง SMS ปลอม อ้างแจกของขวัญปีใหม่ หลอกกดลิงก์ดูดข้อมูลก่อนหลอกโอนเงิน",
+  "source": "สวพ.FM91",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84TXZVMUY0STAzWjRSUl93eTA2UEVEcU0zeVlOWWZtSW1BTjBKc2w0MkdtbmVkYTRFcHZFZHRrUW51cmFDZ3lpM1ItMnNoQQ?oc=5",
+  "published": "2026-12-17",
+  "type": "phishing"
+ },
+ {
+  "title": "รวบอดีตลิเกเปิดบัญชีม้าแก๊งหลอกลงทุน เสียหายกว่า 2 ล้าน พบหมายจับ 9 คดี สารภาพหาเงินซื้อยาเสพติด",
+  "source": "มติชนออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBeXh1UkxxcmNtQnJDLTI2WUxNYkwzclFZTkdYMjlPLUFHU2FWc2pDcHdzWXc2VkJzVVZiU1R4OUFyUldaX1dPTW9sQkphakd5YWVVS2FfQW1UOEpIbTM0dg?oc=5",
+  "published": "2026-12-17",
+  "type": "investment"
+ },
+ {
+  "title": "รวบอดีตลิเก เปิดบัญชีม้า หลอกลงทุนสูญ เหยื่อสูญ 2 ล้านบาท",
+  "source": "ช่อง 7",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHVVV4dTBaNkk2T1dDY2ZUb1FZajlndU1TTUR4YkNMdHZucnVwaUxCTlNmYjVVRnlDc29WOWlwWm1qbnN3RVZR?oc=5",
+  "published": "2026-12-17",
+  "type": "investment"
+ },
+ {
+  "title": "รวบ 4 บัญชีม้าเครือข่ายแก๊งคอลเซ็นเตอร์ ตะลึงเหยื่อจำหน้าตร.ได้",
+  "source": "สยามนิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16WjhIV2VBNWpDdjRFVEZ0ZzFRRGwxejJDU2NBaEsxMTFIeDNNb3JOanBiWUhqNTFRWUVKQVEyOFNwVzBGQ2dtaHFxdUdLWExkQUJN?oc=5",
+  "published": "2026-12-17",
+  "type": "callcenter"
+ },
+ {
+  "title": "มุกใหม่! แก๊งคอลฯ โทรหลอกตำรวจ | Thairath",
+  "source": "www.thairath.co.th",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbTNuYWl1b3dQQ2hyY3MwV2xaT1B2M1hqblJBREtiSTlXVWdad18zRmYxQTFFZVlSdVItZ2ZQUFRlTEEzcUtabEJPRUFJUzUxRXhhNGJnX3YySkZJYkFOcQ?oc=5",
   "published": "2026-12-17",
   "type": "other"
  },
@@ -21,11 +119,123 @@
   "type": "callcenter"
  },
  {
+  "title": "ปอศ.สอบเส้นเงิน \"พิมพิมล\" โอนให้ \"คณิชา-หมอปลา\" ยังไม่สอบปมบัญชีม้า",
+  "source": "Thai PBS",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zSnpiUE4zT1RTZVJIZF9SSmNuLW43TENmWTlLcmphZWNWa1NjcmhSYVBRQ3cyc3dLZG4yQXI2QnNHSjNDYkltS2RrVHZJUzNhVW90czFZNGw?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "ทางหลวงอุบลฯ รวบอดีตลิเก บัญชีม้าตุ๋นลงทุน เสียหายหลายล้าน ประวัติโชกโชน",
+  "source": "เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5acnJUMWRTcHgzV3RIT1pMbGFyaW1uWlY4Z1AzRTk0ODVlbVVxQVVpeVVZUkhDVzl3OHpCU2hTQnA4ZHByaVFKbWdaWnVxSU4zYUtF?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "ทล.อุบล รวบอดีตลิเก เปิดบัญชีม้าหลอกลงทุน หาเงินซื้อยาเสพ อึ้ง เจอหมายจับ 9 คดี!!",
+  "source": "ไทยแทบลอยด์",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tVE1fZ0RwclUxOXZXNUE3eWoyTjEzOHczNXFWd0hva3FjOWdVd2JaMmZkNEU0c1pwdjlNYWxSR0w3d3ZVYlh3YjdxZmZCck1Q?oc=5",
+  "published": "2026-12-17",
+  "type": "investment"
+ },
+ {
+  "title": "ตำรวจทางหลวง รวบอดีตลิเกติดยาเสพติด เปิดบัญชีม้า หลอกเหยื่อลงทุนสูญ 2ล้าน",
+  "source": "ข่าวสด",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WbU1UeHdSb1BmMEZmQ29zdHA1S3hfSVV5cklKTEExTDgyODJwR1BlLVQ2S0I2Y09EaTlsMmdhbm5oSWFmS0R2aDc2TVRsMjBZb0lDUXV4MkE?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "ตร.ช่วยรอบ 2 ป้าเหยื่อสแกมเมอร์ วันแรกหวิดสูญ 1.5 แสน ข้ามวันไปอีกแบงก์ ยันจะโอนให้ได้",
+  "source": "ข่าวสด",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLZEQ5LVJJZ1JwbGJNVDMwWHVXbE9WZVRZa3JyQm5JcHpoUFkyWnhtdm9WYnB4R0xTTmJrakVjVnhpMXVBUU1kRmtJTG9tTThsdHRxd0hJWmhaS2ZPa2xaYTAxdGV0dw?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "ชัดแล้วเส้นเงิน!! \"ปอศ.\" สอบเงินโอน \"กรรชัย กลุ่มเพื่อนอินฟลูฯ\" เข้าบัญชี \"พิมพิมล\" ก่อนถึง \"คณิชา\" ทีม \"กันจอมพลัง\" ยันตัวเลขค่ารักษา \"เกตี-กอหญ้า\" ไม่ตรงยอดรวมบริจาค ปมสอบบัญชีม้าต้องรอแจ้งความ!!",
+  "source": "topnews.co.th",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10cDNCclVodTREVFBSUVVBRndYNjRheVRxdWp4ZDNZTkdvZXZCcjRyanROWUozV3d3aUY2Nl96Zkg2MnlQMVhBMm5ZNE1wWmM?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "ชัด! เส้นเงินบัญชี พิมพิมล โอนต่อ คณิชา-หมอปลา รอ กรรชัย ร้องทุกข์บัญชีม้า ก่อนเรียกสอบ",
+  "source": "Thaiger",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQ3JnMG05WGRQaFU2c1pVYlVzQnB5NDIzdDV6X3puX2k1ZTVQYk5zWGMtckp6UW9Fc2I4QlNLWkpnMVcxbkZkMjVMU2VLU0VX?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "คุณป้าจะโอนให้ได้! หลังแช็ตคุย \"ทหารแพทย์อเมริกัน\" โรแมนซ์สแกม",
+  "source": "ช่อง 7",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tNkxRN2dMZ0lzb1pqMHRWM25XQkRJRmJsZ1l3Vzc2YmV0QXNkUW1QX1BOMmpfWkxVUmU3QVNvdzAwVGJkZVRN?oc=5",
+  "published": "2026-12-17",
+  "type": "romance"
+ },
+ {
+  "title": "คอมมานโดเปิดปฏิบัติการรุ่งอรุณ ตะครุบแก๊งบัญชีม้าคอลเซ็นเตอร์ 4 ราย ทั่วประเทศ",
+  "source": "Head Topics",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UVG5vellOQ25CXzlHd2pzUndwVFRXQ2xBY1lJSHBDMnc3WWhFZDMteWRrXzZfNnVmNG9NVWp5TktxUmtzTTI0V19NTjlfMTZRc2JNWnhneGVrY3E3SktxMjVKOFV1VU9KbGtXeE9B?oc=5",
+  "published": "2026-12-17",
+  "type": "callcenter"
+ },
+ {
+  "title": "คอมมานโดรวบหนุ่มบัญชีม้า หลังหลอกจองที่พักผ่านออนไลน์ อ้างเพื่อนชักชวนแลกค่าจ้าง 500",
+  "source": "เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tYUI5TmxoRTdzVVVGWGtxSXl6M0FSekFoN1Vob1FwRlRCbk91VWc1RU14N0NpcEgzVVpUYzF1TmplLWNGZDByWkt5OUNIbGsxa1hn?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "คอมมานโดตามรวบ “บัญชีม้า” แก๊งเพจปลอมรีสอร์ตหลอกจองที่พัก เหยื่อโอนเงินแต่ไม่ได้ห้อง อ้างเพื่อนจ้างเปิดบัญชีให้ 500 บาท | สวพ.FM91",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uOXZxYVBiOE5DY3dwMng0MkNCcWxDMXFOdHJaMHAwNFFEQS1UbUU3ckE2dFFXTlg3U1BFTDI0VzNWMGsyTlhRTVlUTmdJSHBOcVdmNWxn?oc=5",
+  "published": "2026-12-17",
+  "type": "mule"
+ },
+ {
+  "title": "คอมมานโด เปิดปฏิบัติการ ‘รุ่งอรุณ’ ล่าจับ 4 บัญชีม้า แก๊งคอลเซ็นเตอร์",
+  "source": "เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMSU8wdUhqNTVlUnZJSWpJSjhFX1YyYWVsRURWcl91YW1rdjhseTduZm00ZEJQRTZENmNneEVWZDFBVW9yaDZYNTBlOWtCYmhhUUFn?oc=5",
+  "published": "2026-12-17",
+  "type": "callcenter"
+ },
+ {
+  "title": "กฟจ.สุพรรณบุรี เตือนภัย! มิจฉาชีพปลอมหนังสือ-ใช้ AI ดูดเงิน วอนช่วยสอดส่องแก๊งลักสายไฟ",
+  "source": "เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Sd0hiYlRXZVg4TWpkR2NkSXlQSlRQMWdoVVVyM09reVRsU0drelIySXg4YjNwalBBMjVLa1RqRnpOSGNTRGMyTmZKWnpUTGpIbXQw?oc=5",
+  "published": "2026-12-17",
+  "type": "phishing"
+ },
+ {
+  "title": "EP.161 7 ประโยคมิจฉาชีพ ที่ต้องรีบวางสาย",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xRk04NDB2ekJDcTFpMm9mcThFWGpSRGZfWFB0UGhjZTJ3bzI4Qjl1YXNGOWFkWGNhMjJRdUFZaDM4OFM2bDg2OUI3d3NSYTRKb0lCdHZPWVc2ZFVoRzdSYUQ3M0p5UHA2SVNRSkVINEJveTg?oc=5",
+  "published": "2026-12-17",
+  "type": "other"
+ },
+ {
+  "title": "6 สัญญาณอันตราย ถูกหลอกให้รักออนไลน์ Tinder ผนึกกำลังตำรวจ-AIS สกัดสแกมเมอร์ มิจฉาชีพสายเปย์และกูรูคริปโต",
+  "source": "thestandard.co",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OZFBFdjdLalZXc1FadE9OQW5NUEdjaW04Z2RhMnk5dk95ekhicjd5NlhoQ2xZb3FOZWVoeUtycl91ay1ITFZvSkctSF9xSU81eW5PVzBfa1hPVU43THJxeQ?oc=5",
+  "published": "2026-12-17",
+  "type": "investment"
+ },
+ {
   "title": "โพสต์ทั้งหมด | เตือนภัย! แรงงานไทย เพิ่มความระวัง ถูกหลอกทำงานอันตราย ใช้เงินเดือนสูง-วีซ่าท่องเที่ยวบังหน้า",
   "source": "LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uQ2Fzemc5RHZreUxTX3hWTWJqNGMwdV83Z3dRWExHSHQtQ3NOdkNVSlZNQVRkRkttWjJieE9Gd1BVWW45MjBWV3I5SElYZ1VhMkdRX1lkaFdpZmRRSE80Nzc3NzM?oc=5",
   "published": "2026-12-16",
   "type": "job"
+ },
+ {
+  "title": "เปิดอินไซต์ภัยมิจฉาชีพพุ่งสูงช่วงเทศกาล Whoscall ยกระดับความปลอดภัยทางไซเบอร์รับปีใหม่",
+  "source": "workpointtoday.com",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54c3RMSi1xb2xTeGpocEp1alR6QjJfQ2duay1fLWV4dkphcFptNkMzTm1SZTVDR3IwZHM5elF5YWFwV3BsODR3NUw3cGhIZEVpMHl0YkszakhDS2Nw?oc=5",
+  "published": "2026-12-16",
+  "type": "other"
  },
  {
   "title": "เตือนภัย แรงงานไทย ระวัง ถูกหลอกทำงาน เสี่ยงอันตราย ให้เงินเดือนสูง-วีซ่าท่องเที่ยวบังหน้า",
@@ -40,6 +250,13 @@
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uMVhLZVpWVWRFbTY0QXhoRDlKZWx3TGNpWWNkbXhRdjRHUzE4VzNHVGZqZmRaT2JvVWpsUUw5dEVIZWhyeWJyTkZmMTRvWW1rc2NF?oc=5",
   "published": "2026-12-16",
   "type": "other"
+ },
+ {
+  "title": "หลอกรักลงทุน",
+  "source": "Postjung.com",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQXhFb1NVM3dBS1J6QmxjUmxhOFNoQ3M3Y2FEMkt5cncyMFhiZXdyNGtEUXlsM3RBa1BHay1mOE5aTkplLWJhSkUzZzJaeFA2ZmVNdmtIVTRlN3lEOW5LanZpclpPVVA1QlcyV2pSWnVFV3dNMmVoUHc4eFR5VFozdDRaRXltR1pHSVcxaXpacUNRYnBBS05MRG40bkxkcDdaZUxSbV9XMU9DN0J1MjhCd2FSTkhDUGl1eG1MVmRKdi1wZVUwcUgwbmEwUDdKZw?oc=5",
+  "published": "2026-12-16",
+  "type": "romance"
  },
  {
   "title": "สัมภาษณ์ผ่านแล้ว แต่ไม่มีงานจริง AI ทำให้ Job Scam แนบเนียนกว่าเดิม",
@@ -103,6 +320,13 @@
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMkc2TFMyU0c5TUl3NW5reFZmaVRHbC1CbE9ubEYzdEozZE94SVJraUxsSmJvQWtpcXVhY1JtcENES3NWN2xVR0l5THktVnBTWmJmZA?oc=5",
   "published": "2026-12-16",
   "type": "callcenter"
+ },
+ {
+  "title": "คำเตือนเกี่ยวกับมิจฉาชีพที่แอบอ้างเป็นหน่วยงานประกันสังคมเพื่อหลอกลวงประชาชนให้ได้รับบัตรประกันสุขภาพอิเล็กทรอนิกส์และคืนเงินสมทบประกันสุขภาพ",
+  "source": "Vietnam.vn",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzBROGZlenpTbThFbDRyVkxqWnJLdXk3MlBtajBBUWdBbXROU21aMzRtSTNQTE5XSk1XX3cyV05oQzNuT1hzWlZ0MU9ZOXFwR3MxRmdHV3EwR0ZRbXZ6eDlhcld2eVZzTzhNdnAtV2tMRHNsVDFETnY4RXNKY1A2YXRpNW5teE52dnEybUtGZzB0WHNKLTlnOS13UEpyMGMtcnFHTWc1cnFMYXhjNC01NUhn?oc=5",
+  "published": "2026-12-16",
+  "type": "other"
  },
  {
   "title": "คำเตือนเกี่ยวกับกลโกงที่เกี่ยวข้องกับการแฮ็กบัญชี Zalo และการใช้ AI ปลอมเสียงญาติเพื่อจุดประสงค์ในการฉ้อโกง",
@@ -189,6 +413,13 @@
   "type": "other"
  },
  {
+  "title": "ประกาศเตือนภัยกลโกงทางไซเบอร์ และแนวทางปฏิบัติเพื่อความปลอดภัยของสมาชิก",
+  "source": "สหกรณ์ ออม ทรัพย์ กรม ป่า ไม้",
+  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZbmdCQTQzVnUxOER4Tm1BMXJBdUU3YXJYVDJkRHozSUxuaEY0Tnh6NU84SW16Z25XYkdMd2dzc0V5UDJqay00YXdhbw?oc=5",
+  "published": "2026-12-15",
+  "type": "other"
+ },
+ {
   "title": "ตำรวจสอบสวนกลาง บุกรวบกรรมการบริษัทบัญชีม้า เสียหายยับ 200 ล้านบาท | The Bangkok Insight",
   "source": "LINE TODAY",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ic3l5aDFGTXo2RkJCNi0yUWVObklOOU1XTzVRMmtiRFF6b0JtTjZPMEtVdkNPVFlRcUVYVXh4dDFHZW1EQ2w3aWRWX3NZQ3NwU2M4N3dn?oc=5",
@@ -199,6 +430,13 @@
   "title": "ตม.เชียงแสน รับตัว 27 คนไทยกลับจากลาว พบ 1 รายมีหมายจับฉ้อโกง-บัญชีม้า",
   "source": "แนวหน้า",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IeGpuYjhKUmtvMkFNQ3lYZEN1U2tDS1VOaDczUlhzcGZOMFg4TDd0NGFPSHVVbGpYQnExYnU5c3pCTWY1R3dHUjJaRjlnUXFiQVJQQXJSSDUxdw?oc=5",
+  "published": "2026-12-15",
+  "type": "mule"
+ },
+ {
+  "title": "ตกเป็นเหยื่อ : เตือนภัย ระวังตกเป็นบัญชีม้าโดยไม่รู้ตัว | CH7ON ช่อง 7HD",
+  "source": "ch7.com",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53VzNFb2VHRU5PTlJ4MW80N1FyYkw2MWF2a0VRZm9kY21fZ2g1UDQxaDlnS3hQZ0tsc3JpdVlZNXN1bTJxdWNPNlJ3?oc=5",
   "published": "2026-12-15",
   "type": "mule"
  },
